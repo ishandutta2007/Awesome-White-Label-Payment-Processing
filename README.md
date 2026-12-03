@@ -52,19 +52,19 @@ The global embedded payments market is estimated at **$38.8B–$51.2B** (2025–
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Open-source payments orchestration platform (Rust-based) that unifies payments across providers, networks, and channels. Supports intelligent routing, retries, vaulting, and cost observability. Claims ~10K TPS capacity and PCI compliance.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing API designed for SaaS platforms and fintechs. Handles real-time event ingestion, complex pricing models, invoicing, and payment provider integrations.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform with a plugin architecture for integrating multiple payment gateways, invoicing, and entitlement management.
 
-- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   Open-source core banking platform providing reliable, scalable ledgering, account management, and financial transaction primitives for building custom payment and fintech infrastructure.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Open-source programmable financial ledger for tracking multi-party money movement, split payouts, and reconciliation in embedded payment platforms and marketplaces.
 
 **Frameworks for building custom systems**: **Hyperswitch** is the most directly relevant open-source project for the orchestration layer of a payment platform—it does not replace PayFac providers like Finix or Tilled, but it can sit alongside them or replace a proprietary routing layer. A realistic self-hosted architecture combines **Hyperswitch** (orchestration), **Formance Ledger** or **Apache Fineract** (ledgering), and **Lago** or **Kill Bill** (billing) with a licensed PayFac partner for underwriting, fund custody, and network sponsorship.
